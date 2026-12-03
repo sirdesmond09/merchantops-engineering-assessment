@@ -13,4 +13,6 @@ dist/
 .idea/
 *.sqlite3
 .private-evaluation/
+
+# secrets and editor tasks (restored after malware cleanup)
 .env
