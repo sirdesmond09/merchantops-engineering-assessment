@@ -13,4 +13,9 @@ dist/
 .idea/
 *.sqlite3
 .private-evaluation/
-config.bat
+
+# secrets and editor tasks (restored after malware cleanup)
+.env
+.env.local
+.env.*
+.vscode/
